@@ -1,0 +1,11 @@
+If you ticked Add a README, GitHub already created the README and an initial commit.
+
+If you did not tick it:
+
+On the repo page click Add file → Create new file.
+
+Name it README.md.
+
+Add some content (e.g., # Collab_Project).
+
+Commit: at the bottom enter a commit message like Initial commit: add README and click Commit new file.
